@@ -17,6 +17,7 @@ pnpm install
 
 # run locally
 npx nx dev remote-mcp-server
+test
 ```
 
 You should be able to open [`http://localhost:8787/`](http://localhost:8787/) in your browser
